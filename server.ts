@@ -23,10 +23,14 @@ const BASE_DIR =
     ? __dirname
     : path.dirname(fileURLToPath(import.meta.url));
 const RAW_PORT = process.env.PORT;
-const IS_NAMED_PIPE = typeof RAW_PORT === 'string' && RAW_PORT.startsWith('\\\\.\\pipe\\');
-const PORT: string | number = IS_NAMED_PIPE ? RAW_PORT : Number(RAW_PORT) || 3000;
+const IS_SOCKET_OR_PIPE =
+  typeof RAW_PORT === 'string' && RAW_PORT.trim().length > 0 && Number.isNaN(Number(RAW_PORT));
+const PORT: string | number = IS_SOCKET_OR_PIPE ? RAW_PORT : Number(RAW_PORT) || 3000;
 const IS_PROD =
-  process.env.NODE_ENV === 'production' || Boolean(process.env.IISNODE_VERSION);
+  process.env.NODE_ENV === 'production' ||
+  Boolean(process.env.IISNODE_VERSION) ||
+  process.env.PLESK_STANDALONE === 'true' ||
+  !fs.existsSync(path.resolve(BASE_DIR, 'src'));
 
 // Ephemeral HMAC signing key if ADMIN_SESSION_SECRET is not provided via environment
 const SESSION_SECRET =
@@ -862,9 +866,9 @@ async function startServer() {
     });
   }
 
-  if (IS_NAMED_PIPE) {
+  if (IS_SOCKET_OR_PIPE) {
     app.listen(PORT, () => {
-      console.log(`Server listening on Windows pipe ${PORT}`);
+      console.log(`Server listening on socket/pipe ${PORT}`);
     });
   } else {
     app.listen(PORT as number, '0.0.0.0', () => {

@@ -141,19 +141,21 @@ async function buildPleskPackage() {
   fs.rmSync(OUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
-  console.log('3/5 Bundling standalone Windows Plesk Node.js server (app.cjs)...');
+  console.log('3/5 Bundling standalone Windows Plesk Node.js server (app.js)...');
   await esbuild.build({
     entryPoints: [path.resolve(ROOT_DIR, 'server.ts')],
-    outfile: path.resolve(OUT_DIR, 'app.cjs'),
+    outfile: path.resolve(OUT_DIR, 'app.js'),
     bundle: true,
     platform: 'node',
     format: 'cjs',
     target: 'node18',
     external: ['express', 'dotenv', 'vite'],
     banner: {
-      js: 'process.env.NODE_ENV = process.env.NODE_ENV || "production";',
+      js: 'process.env.PLESK_STANDALONE = "true"; process.env.NODE_ENV = "production";',
     },
   });
+  // Compatibility shim so both app.js (Plesk default) and app.cjs work out of the box
+  fs.writeFileSync(path.resolve(OUT_DIR, 'app.cjs'), "require('./app.js');\n", 'utf8');
 
   console.log('4/5 Copying dist/, web.config, hosting data, upload dir, and production package.json...');
   copyDir(path.resolve(ROOT_DIR, 'dist'), path.resolve(OUT_DIR, 'dist'));
@@ -183,9 +185,9 @@ async function buildPleskPackage() {
     private: true,
     version: '1.0.0',
     description: 'Dalia Ayurved College & Hospital (DAC&H) — Windows Plesk Production Package',
-    main: 'app.cjs',
+    main: 'app.js',
     scripts: {
-      start: 'node app.cjs',
+      start: 'node app.js',
     },
     dependencies: {
       dotenv: rootPkg.dependencies?.dotenv || '^17.2.3',
@@ -203,20 +205,20 @@ async function buildPleskPackage() {
 
   const deployGuide = `# Windows Hosting (Plesk) Direct ZIP Deployment Guide — DAC&H
 
-Upload \`plesk-deploy.zip\` directly into your domain's Plesk \`/httpdocs\` folder and click **Extract Files** in Plesk File Manager. All files extract cleanly to the top level of \`/httpdocs\`.
+Upload \`plesk-deploy.zip\` directly into your domain or subdomain **Application Root** folder in Plesk (for example \`/httpdocs\` or \`/DAC-H.daliacampus.in\`) and click **Extract Files** in Plesk File Manager. All files extract cleanly to the top level of that folder so \`app.js\` is immediately found by Plesk.
 
 ## Step-by-Step Plesk Setup
-1. **Upload & Extract ZIP**:
-   - Open **Plesk → Websites & Domains → Your Domain → Files** (\`/httpdocs\`).
-   - Upload \`plesk-deploy.zip\` and click **Extract Files** (overwrite existing if updating).
-   - Delete \`plesk-deploy.zip\` from \`/httpdocs\` after extraction.
+1. **Upload & Extract ZIP into Application Root**:
+   - Open **Plesk → Websites & Domains → Your Domain / Subdomain → Files**.
+   - Make sure you are inside the exact **Application Root** shown in Plesk Node.js (e.g. \`/DAC-H.daliacampus.in\` or \`/httpdocs\`).
+   - Upload \`plesk-deploy.zip\` and click **Extract Files** (choose replace/overwrite existing).
+   - Verify that \`app.js\`, \`web.config\`, \`package.json\`, and \`dist/\` sit directly inside that folder (not inside an extra subfolder), then delete \`plesk-deploy.zip\`.
 2. **Configure Node.js in Plesk**:
-   - Open **Websites & Domains → Your Domain → Node.js**.
+   - Open **Websites & Domains → Your Domain / Subdomain → Node.js**.
    - **Node.js Version**: \`18.x\`, \`20.x\`, or \`22.x\` LTS
    - **Application Mode**: \`production\`
-   - **Document Root**: \`/httpdocs/dist\` (or \`/httpdocs\`)
-   - **Application Root**: \`/httpdocs\`
-   - **Application Startup File**: \`app.cjs\`
+   - **Application Root**: your domain/subdomain folder (e.g. \`/DAC-H.daliacampus.in\` or \`/httpdocs\`)
+   - **Application Startup File**: \`app.js\`
 3. **Install Dependencies**:
    - Click **NPM install** (installs only \`express\` and \`dotenv\`).
 4. **Set Admin Credentials (Custom Environment Variables)**:
@@ -225,9 +227,9 @@ Upload \`plesk-deploy.zip\` directly into your domain's Plesk \`/httpdocs\` fold
    - \`ADMIN_LOGIN_PASSWORD\` = *(your chosen admin password)*
    - \`ADMIN_SESSION_SECRET\` = *(any random 32+ character string)*
 5. **Folder Write Permissions**:
-   - Ensure the Plesk IIS pool user (\`IWPD_...\`) has **Modify / Write** permissions on \`/httpdocs/data\` and \`/httpdocs/public/uploads/faculty\`.
+   - Ensure the Plesk IIS pool user (\`IWPD_...\`) has **Modify / Write** permissions on \`data\` and \`public/uploads/faculty\` inside your Application Root.
 6. **Firebase Authorized Domain**:
-   - Add your domain in **Firebase Console → Authentication → Settings → Authorized domains** for the Admins tab.
+   - Add your domain/subdomain in **Firebase Console → Authentication → Settings → Authorized domains** for the Admins tab.
 7. **Start / Restart App**:
    - Click **Enable Node.js** or **Restart App**.
 `;

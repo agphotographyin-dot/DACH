@@ -355,7 +355,7 @@ export function AdminPage({ onNavigate }: AdminPageProps) {
       window.setTimeout(() => URL.revokeObjectURL(url), 1000);
       showFeedback(
         'success',
-        'Downloaded dalia-ayurved-plesk-deploy.zip — upload and extract directly inside Plesk /httpdocs.'
+        'Downloaded dalia-ayurved-plesk-deploy.zip — upload and extract directly inside your Plesk Application Root (e.g. /DAC-H.daliacampus.in or /httpdocs).'
       );
     } catch (err) {
       showFeedback('error', formatActionError(err));

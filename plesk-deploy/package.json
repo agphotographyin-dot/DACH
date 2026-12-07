@@ -3,9 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "description": "Dalia Ayurved College & Hospital (DAC&H) — Windows Plesk Production Package",
-  "main": "app.cjs",
+  "main": "app.js",
   "scripts": {
-    "start": "node app.cjs"
+    "start": "node app.js"
   },
   "dependencies": {
     "dotenv": "^17.2.3",
