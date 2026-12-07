@@ -1,0 +1,238 @@
+{
+  "faculties": [
+    {
+      "id": "dr-nirajkumar-mehta",
+      "name": "Dr. Nirajkumar D. Mehta",
+      "designation": "Principal & Professor",
+      "department": "Dravyaguna",
+      "qualification": "MD (Ayu)",
+      "experience": "19 Years",
+      "experienceYears": 19,
+      "photo": "/assets/aistudio/nirajkumar_0db40f90.jpg",
+      "pdfUrl": "/assets/aistudio/College_Teaching_Staff_Details_05ca7fad.pdf",
+      "pdfLabel": "Teaching Staff Directory PDF",
+      "ncismVerified": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "dr-sangeeta-patil",
+      "name": "Dr. Sangeeta P. Patil",
+      "designation": "Professor",
+      "department": "Samhita & Siddhant",
+      "qualification": "MD (Ayu)",
+      "experience": "16 Years",
+      "experienceYears": 16,
+      "photo": "/assets/aistudio/sangeeta_51c66e67.jpg",
+      "pdfUrl": "/assets/aistudio/Sangeeta_Patil_bb7985a9.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "htmlProfileUrl": "/assets/aistudio/Sangeeta-Patil_fb8ac7d4.html",
+      "ncismVerified": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "dr-rakesh-changani",
+      "name": "Dr. Rakesh M. Changani",
+      "designation": "Associate Professor",
+      "department": "Samhita & Siddhant",
+      "qualification": "MD (Ayu)",
+      "experience": "8 Years",
+      "experienceYears": 8,
+      "photo": "/assets/aistudio/rakesh_020b6d26.jpg",
+      "pdfUrl": "/assets/aistudio/Rakesh_Changani_922c5529.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 3
+    },
+    {
+      "id": "dr-madhuri-vitekar",
+      "name": "Dr. Madhuri B. Vitekar",
+      "designation": "Associate Professor",
+      "department": "Samhita & Siddhant",
+      "qualification": "MD (Ayu)",
+      "experience": "2 Years",
+      "experienceYears": 2,
+      "photo": "/assets/aistudio/madhuri_aa2d9bea.jpg",
+      "pdfUrl": "/assets/aistudio/Madhuri_Vitekar_c8cd5ac5.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 4
+    },
+    {
+      "id": "dr-jayeshbhai-shiyani",
+      "name": "Dr. Jayeshbhai G. Shiyani",
+      "designation": "Associate Professor (Sanskrit)",
+      "department": "Samhita & Siddhant",
+      "qualification": "MD (Ayu)",
+      "experience": "2 Years",
+      "experienceYears": 2,
+      "photo": "/assets/aistudio/jayeshbhai_1bb6243d.jpg",
+      "pdfUrl": "/assets/aistudio/Jayesh_Shiyani_901656f0.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 5
+    },
+    {
+      "id": "dr-suresh-hanmante",
+      "name": "Dr. Suresh S. Hanmante",
+      "designation": "Professor",
+      "department": "Rachana Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "23 Years",
+      "experienceYears": 23,
+      "photo": "/assets/aistudio/suresh_c675855e.jpg",
+      "pdfUrl": "/assets/aistudio/Suresh_Hanmante_009eab68.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 6
+    },
+    {
+      "id": "dr-jayantibhai-vaghela",
+      "name": "Dr. Jayantibhai D. Vaghela",
+      "designation": "Professor",
+      "department": "Rachana Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "39 Years",
+      "experienceYears": 39,
+      "photo": "/assets/aistudio/jayantibhai_86a4d34a.jpg",
+      "pdfUrl": "/assets/aistudio/J_D_Vaghela_977b2111.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 7
+    },
+    {
+      "id": "dr-vijay-patel",
+      "name": "Dr. Vijay A. Patel",
+      "designation": "Professor",
+      "department": "Rachana Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "10 Years",
+      "experienceYears": 10,
+      "photo": "/assets/aistudio/vijay_46443065.jpg",
+      "pdfUrl": "/assets/aistudio/Vijay_Patel_cf707b49.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 8
+    },
+    {
+      "id": "dr-vrunda-hirpara",
+      "name": "Dr. Vrunda G. Hirpara",
+      "designation": "Assistant Professor",
+      "department": "Rachana Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "Academic Faculty",
+      "experienceYears": 0,
+      "photo": "/assets/aistudio/Vrunda_1dc1cb4f.jpg",
+      "pdfUrl": "/assets/aistudio/College_Teaching_Staff_Details_05ca7fad.pdf",
+      "pdfLabel": "Teaching Staff Directory PDF",
+      "ncismVerified": true,
+      "displayOrder": 9
+    },
+    {
+      "id": "dr-sampada-korde",
+      "name": "Dr. Sampada R. Korde",
+      "designation": "Assistant Professor",
+      "department": "Rachana Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "3.5 Years",
+      "experienceYears": 3.5,
+      "photo": "/assets/aistudio/Sampada_1d8c3f63.jpg",
+      "pdfUrl": "/assets/aistudio/Sampada_Korde_f69c092d.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 10
+    },
+    {
+      "id": "dr-vikram-shah",
+      "name": "Dr. Vikram A. Shah",
+      "designation": "Professor",
+      "department": "Kriya Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "18 Years",
+      "experienceYears": 18,
+      "photo": "/assets/aistudio/Vikram_41e24246.jpg",
+      "pdfUrl": "/assets/aistudio/Vikram_shah_4463f8d4.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 11
+    },
+    {
+      "id": "dr-priya-thakur",
+      "name": "Dr. Priya C. Thakur",
+      "designation": "Professor",
+      "department": "Kriya Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "14 Years",
+      "experienceYears": 14,
+      "photo": "/assets/aistudio/Priya_bbd75595.jpg",
+      "pdfUrl": "/assets/aistudio/Priya_Thakur_-_Patil_b4c87050.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 12
+    },
+    {
+      "id": "dr-chirag-chand",
+      "name": "Dr. Chirag P. Chand",
+      "designation": "Assistant Professor",
+      "department": "Kriya Sharir",
+      "qualification": "MD (Ayu)",
+      "experience": "3 Years",
+      "experienceYears": 3,
+      "photo": "/assets/aistudio/Chirag_97795e8f.jpg",
+      "pdfUrl": "/assets/aistudio/Chirag_Popat_Chand_46e37710.pdf",
+      "pdfLabel": "NCISM Faculty Registration PDF",
+      "ncismVerified": true,
+      "displayOrder": 13
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-dravyaguna",
+      "name": "Dravyaguna",
+      "subtitle": "Ayurvedic Pharmacology & Materia Medica",
+      "description": "Study of medicinal plants, botanical identification, pharmacodynamics (Rasa, Guna, Virya, Vipaka), and therapeutic formulation led by Principal Dr. Nirajkumar D. Mehta.",
+      "displayOrder": 1
+    },
+    {
+      "id": "dept-samhita-siddhant",
+      "name": "Samhita & Siddhant",
+      "subtitle": "Classical Treatises, Philosophy & Sanskrit",
+      "description": "Mastery of foundational Ayurvedic compendia, philosophical tenets, history of Ayurveda, and Sanskrit linguistic precision for authentic textual interpretation.",
+      "displayOrder": 2
+    },
+    {
+      "id": "dept-rachana-sharir",
+      "name": "Rachana Sharir",
+      "subtitle": "Human Anatomy & Structural Sciences",
+      "description": "Comprehensive anatomical education combining classical Ayurvedic Sharir descriptions with modern anatomical dissection, histology, and museum specimens.",
+      "displayOrder": 3
+    },
+    {
+      "id": "dept-kriya-sharir",
+      "name": "Kriya Sharir",
+      "subtitle": "Ayurvedic & Modern Human Physiology",
+      "description": "Exploration of Dosha, Dhatu, Mala, Prakriti assessment, and systemic human physiology supported by dedicated diagnostic and experimental laboratories.",
+      "displayOrder": 4
+    }
+  ],
+  "academicSettings": {
+    "institutionId": "AYU0850",
+    "trustName": "Shri Dalia Education Foundation Trust",
+    "affiliation": "National Commission for Indian System of Medicine (NCISM) · Gujarat Ayurved University",
+    "academicSession": "2025–2026",
+    "intakeCapacity": "60 B.A.M.S. Seats",
+    "hospitalBeds": "60-Bed Attached Ayurved Hospital",
+    "masterStaffPdfUrl": "/assets/aistudio/College_Teaching_Staff_Details_05ca7fad.pdf",
+    "academicNotice": ""
+  },
+  "academicDocuments": [
+    {
+      "id": "doc-ncism-teaching-staff",
+      "title": "NCISM College Teaching Staff Directory & Verification Record",
+      "category": "NCISM Disclosure",
+      "documentUrl": "/assets/aistudio/College_Teaching_Staff_Details_05ca7fad.pdf",
+      "publishedDate": "2025–2026",
+      "notes": "Master register of NCISM-verified teaching faculty across Dravyaguna, Samhita & Siddhant, Rachana Sharir, and Kriya Sharir."
+    }
+  ],
+  "updatedAt": "2026-12-07T21:28:47.148Z"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dalia Ayurved College & Hospital",
+  "description": "Official institutional website for Dalia Ayurved College & Hospital (DAC&H), part of Dalia Campus, NH8, Kanera, Gujarat — featuring B.A.M.S. academic programs, NCISM-registered faculty directory, Chairman's message, vision & mission, and campus contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
